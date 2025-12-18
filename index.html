@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAVASCRIPT  PRACTICE</title>
+</head>
+<body>
+    <h1>This is the HTML page</h1>
+   <script>
+    console.log("welcome to javascript")
+    // alert("hello js");
+    //Declaring a variable in javascript
+    //let,var and const
+   let firstName ="victor";
+   const pi=3.14;
+   let myAge =22;
+   console.log(`my name is ${firstName} and i am ${myAge}`)
+   console.log(`The value of pi is ${pi}`)
+   //Datatypes
+     //Number
+     let length = 16;
+     let weight = 40;
+     console.log (`the datatype of ${length} is`, + typeof length)
+       //string
+       let firstName1 ="koech";
+       let lastNmae ="kipyegon";
+       console.log(typeof firstName);
+       //boolean
+       let isStudent = true;
+       let isAdmin = false;
+       console.log(typeof isStudent)
+
+       //undefined
+       let x;
+       console.log(typeof x);
+       //null
+       let y =null //object ((this is known as a quirk in Javascript))
+       console.log(typeof y) 
+
+       //objects 
+       //objects is a collection of a key-values pairs
+       const person ={
+        firstName:"John",
+        lastName:"njeu",
+        age:23,
+        eyeColor:"blue"
+       }
+    //Accessing object properties
+       //dot notation
+       console.log(person.firstName);
+       console.log(person)
+
+       //[] index notation
+       console.log(person['lastName'])
+       const person1 ={}
+       console.log(person1)
+       //add properties
+       person1.lastName = "victor"
+       console.log(person1)
+         //operators
+         //1. arithmetic operations
+         let Number1 =30;
+         let Number2 =50;
+         let addition = Number1 + Number2;
+         let subtraction = Number1 - Number2;
+          console.log(addition);
+         console.log (subtraction);
+         console.log()
+         console.log( Number1 * Number2)
+      // comparisons operators
+      console.log (Number1==Number2)//check the value only
+      console.log(Number1===Number2)//checking the datatype and value
+        //Not equal operator
+      console.log(Number1 != Number2);
+      //greater and less than operator
+      console.log (Number1 > Number2);
+       console.log (Number1 < Number2);
+       //conditional statements
+      //if statements 
+      // if(condition){
+      //   //code to be executed
+      // }  
+      let Age = 30;
+      if(Age > 18){
+        console.log("Iam an adult")
+      } 
+      //if else statement
+      // if(condition){
+      //   //do this
+      // } else{
+      //   //do that
+      // }
+      let num1 = 10;
+      if(num1 >0){
+        console.log ("this is a positive number");
+      }else{
+        console.log("this is a negative number")
+      }
+      //if else if condition 
+     if (num1 >0){
+      console.log("This is a positive number");
+     }else if(num1 < 0){
+      console.log("This is a negative number");
+     }else{
+      console.log("Zero");
+     }
+
+   </script>
+    
+</body>
+</html>
